@@ -6,9 +6,9 @@
 
 **About me**
 
-- 📙 I'm a third-year computer science student in the CMI program at the University of Montpellier. 
-- 💻 I'm passionnate about local AI. 
-- 🔨 I'm currently working on MLXL3.
+-  I'm a third-year computer science student in the CMI program at the University of Montpellier. 
+-  I'm passionnate about local AI. 
+-  I'm currently working on MLXL3.
 <br>
 
 [Portfolio](https://henk0o.tech) · [LinkedIn](https://fr.linkedin.com/in/lucas-bauduin)
